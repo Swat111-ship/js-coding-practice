@@ -205,3 +205,135 @@ else{
 }
 
 // print  n natural number
+const greeting=(x,y)=> console.log("hello world",x+y);
+greeting(12,78);
+
+// let numbers=[1,2,3,4,5];
+// const arr=numbers.forEach();
+// console.log(arr);
+
+hello(hey);
+function hello(element){
+    console.log("hello");
+}
+function hey(element){
+    console.log("hey");
+}
+//function double(n){return n*2}
+const double=n=>n*2;
+console.log(double(13));
+
+//takes two numbers and return their sum
+const add=(x,y)=>x+y;
+console.log(add(16,32));
+
+//takes no arguments and prints hello
+const greet=()=>console .log("hello");
+greet();
+// returns undefined
+const triple=n=>{n*3;};
+console.log(triple(6));
+
+//
+const a=(b)=>console.log("name:",b);
+a("name");
+
+
+//
+const status=(marks)=>{
+    if(marks>40){
+        console.log("pass");
+    }else{
+        console.log("fail");
+    }
+}
+status(40);
+status(35);
+status(56);
+
+
+//each number squared
+const nums=[1,2,3,4,5];
+const squares=nums.map(n=>n*n);
+const cubes=nums.map(n=>n*n*n);
+console.log(squares);
+console.log(cubes);
+
+
+// uppercase
+const names=["sWaTi","sNeHa"];
+console.log(names.map(n=>n.toUpperCase()));
+console.log(names.map(n=>n.toLowerCase()));
+
+//celcius to fahreinheit
+const celsius=[10,20,30];
+const fahreinheit=celsius.map(c=>c*9/5+32);
+console.log(fahreinheit);
+
+//using filter method
+const nums=[1,2,3,4,5,6];
+const evens=nums.filter(num=>num%2==0);
+console.log(evens);
+
+//
+const nums=[1,2,3,4,5,6];
+const evens=nums.filter(nums=>nums!=2);
+console.log(evens);
+
+let subjects={
+    maths:89,
+    DBMS:78,
+    microcontroller:82,
+    DSA:79,
+    c:80
+}
+
+console.log(subjects);
+
+//
+let speedlimit=70;
+const express_highway={
+    aboveSpeedlimit:120,
+    belowSpeedlimit:50,
+    averageSpeedlimit:80
+}
+const results=Object.entries(express_highway).filter((above, below)=>speedlimit>60 ? above:below);
+console.log(results);
+
+const car_limits=[50,60,70,80,90];
+const limit=car_limits.filter((car_limits)=> car_limits>50);
+console.log(limit);
+
+//print num from 1 to 100
+for(let i=0; i<=100;i++){
+    console.log(i);
+}
+
+//numbers 10 to 1
+for(let i=10;i>=1;i--){
+    console.log(i);
+}
+
+//print even numbers from 1 to 20
+for(let i=1;i<=20;i++){
+    if(i%2==0){
+        console.log(i);
+    }
+}
+//sum of all numbers from 1 to 100
+for(let i=1;i<100;i++){
+    sum=i+1;
+    console.log(sum);
+}
+
+//multiplication table of 7 from 7*1 up to 7*10
+for(let i=1;i<=10;i++){
+    multiplication=7*i;
+    console.log(multiplication);
+}
+//factorial of 5
+const fact=5;
+for(let i=0;i<=10;i++){
+    fact=i*fact(i-1);
+    console.log(fact);
+}
